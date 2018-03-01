@@ -77,7 +77,7 @@
 - Damage given: 10 life points. 
 - Attacks needed to be destroyed: 1. 
 
-**Rock:**
+**Rock: (*)**
 - Static. 
 - Blocks the player's path. 
 - Attacks needed to be destroyed: 1. 
@@ -118,3 +118,5 @@
 
 ### Flow Map
 - To be implemented 
+
+(*) This sign means it's an optional idea in the game, that can be not implemented. 
